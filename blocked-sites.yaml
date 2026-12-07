@@ -98,3 +98,5 @@ payload:
   - "*.wowfah.com"
   - "linkedin.com"
   - "*.linkedin.com"
+  - "me.sh"
+  - "*.me.sh"
