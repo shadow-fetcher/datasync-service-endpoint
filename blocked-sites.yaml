@@ -104,3 +104,5 @@ payload:
   - "*.wowforevertalent.com"
   - "manualslib.com"
   - "*.manualslib.com"
+  - "amazon.com"
+  - "*.amazon.com"
