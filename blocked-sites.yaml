@@ -106,3 +106,5 @@ payload:
   - "*.manualslib.com"
   - "amazon.com"
   - "*.amazon.com"
+  - "freedownloadmanager.org"
+  - "*.freedownloadmanager.org"
